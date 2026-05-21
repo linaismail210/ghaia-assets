@@ -1,0 +1,2 @@
+# ghaia-assets
+official signature
